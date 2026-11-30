@@ -1,10 +1,11 @@
 # C Programming – Semester 1
 
-A collection of C programming exercises completed during my first semester of BTech CSE (AI).
+A collection of C programming exercises completed during my first semester of BTech CSE (AI). 
 
 ## Programs
 
 - **Original practice files:** Available in the repository root.
+- **programs 1-74** organised as individual source files.
 - **Programs 74–120 and 124–180:** Organized as individual source files in [`Programs-74-180/`](Programs-74-180/).
 - **Total in the organized folder:** 104 C source files.
 - **Programs 121–123:** Intentionally skipped.
