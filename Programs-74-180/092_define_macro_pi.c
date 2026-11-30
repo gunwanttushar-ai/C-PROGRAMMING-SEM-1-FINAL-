@@ -1,0 +1,4 @@
+/* Program 92: define macro pi */
+#include <stdio.h>
+#define PI 3.14
+int main(){float r;printf("Enter radius: ");scanf("%f",&r);printf("Area = %.2f",PI*r*r);return 0;}

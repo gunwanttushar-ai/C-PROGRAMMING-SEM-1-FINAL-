@@ -39,3 +39,18 @@ Here is an overview of the programs available in this repository:
 * *Language:* C
 * *Compiler:* GCC
 *
+
+## Additional Programs (74–180)
+
+The `Programs-74-180/` folder contains individual C source files for Programs 74–120 and 124–180. Programs 121–123 were intentionally skipped.
+
+- 104 individual `.c` files
+- Each filename begins with its original program number.
+- Programs 179 and 180 are the finalized prime-checking function and ascending-array sorting versions.
+
+Compile a program with GCC, for example:
+
+```bash
+gcc Programs-74-180/074_compound_interest.c -o program -lm
+./program
+```
